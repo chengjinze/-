@@ -174,11 +174,19 @@ class Intent(SagtBaseModel):
     intent_description: str = Field(default="", description="意图描述")
 
     @classmethod
-    def get_example_instance(cls):
+    def get_example_instance(cls):  # cls 代表“当前类本身”，而不是实例 ，返回的是类对象
         return cls(
             intent_id="chat_suggestion",
             intent_description="生成聊天建议"
         )
+        
+    """
+    等价于：
+        intents = Intent(
+            intent_id="chat_suggestion",
+            intent_description="生成聊天建议"
+        )
+    """
 
 
 class TaskResult(SagtBaseModel):

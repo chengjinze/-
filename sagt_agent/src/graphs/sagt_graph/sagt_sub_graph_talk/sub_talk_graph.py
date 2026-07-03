@@ -62,6 +62,8 @@ def just_talk_node(state: SubTalkState, config: RunnableConfig):
         logger.info(f"generated_just_talk_output: {generated_just_talk_output}")
 
         if not generated_just_talk_output.just_talk_output:
+            #等价于：if generated_just_talk_output.just_talk_output == "":
+
             return {
                 SubTalkStateField.TASK_RESULT: TaskResult(
                     task_result="我好像没有理解你的意思",

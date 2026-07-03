@@ -4,17 +4,16 @@
 提供通用的函数调试功能，自动打印入参和出参
 """
 
-import functools
-import inspect
+import functools # 装饰器
+import inspect # 获取函数的映射参数
 import json
 import time
 from typing import Any, Callable, Dict, List, Optional, Union
 from datetime import datetime
-from pprint import pformat
-
+from pprint import pformat # pretty print 完美打印
 import os
-import sys
-sys.path.append(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+import sys # 添加项目根目录到系统路径
+sys.path.append(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))) # 添加项目根目录到系统路径
 
 from utils.agent_logger import get_logger
 
